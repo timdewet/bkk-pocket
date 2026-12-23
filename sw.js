@@ -1,4 +1,4 @@
-const CACHE = 'bkk-pocket-v3';
+const CACHE = 'bkk-pocket-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
