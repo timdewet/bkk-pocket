@@ -1,4 +1,4 @@
-const CACHE = 'bkk-pocket-v4';
+const CACHE = 'ssisa-coach-v1';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
